@@ -1,0 +1,4 @@
+What religion in 2036 will look like in the Netherlands.  
+I think that separate families or communities will keep believing in God because of the family that constantly practices religion. However, the younger generation in the Netherlands is prone to develop quickly, so they might separate from their family's values. These people may believe, but won’t feel the belonging to religion or God. Nor will they practice going to church. 
+
+In my opinion, this will happen because of the outdated and unfair values that the church supports. For example male-only leadership, restrictive social roles for women (home chores, children care etc) and men (provide, lead, work). 
